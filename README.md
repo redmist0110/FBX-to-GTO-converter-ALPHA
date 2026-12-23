@@ -52,7 +52,7 @@ These tests demonstrate that the conversion workflow works with the tested model
 
 ## AI Disclosure
 
-**This project was generated with the assistance of artificial intelligence (ChatGPT by OpenAI).**
+**This project was generated with the assistance of artificial intelligence (ChatGPT by OpenAI and Claude by Anthropic).**
 
 The code, conversion logic, and supporting files were AI-generated during an experimental reverse-engineering project. The project was tested and refined through practical testing, but it should not be considered a professionally developed or fully validated tool.
 
