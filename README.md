@@ -1,72 +1,44 @@
-# SWTFU GTO Converter
+# SWTFU2 GTO Converter
 
-**An experimental FBX-to-GTO conversion tool for Star Wars: The Force Unleashed.**
+**Experimental FBX-to-GTO conversion utility for Star Wars: The Force Unleashed II.**
 
-SWTFU GTO Converter is a Python-based tool designed to convert 3D character mesh data from FBX files into the proprietary GTO format used by *Star Wars: The Force Unleashed*.
+This Python tool converts 3D character meshes from FBX into the proprietary GTO format used by *Star Wars: The Force Unleashed II*. It takes an existing GTO asset as a base template, keeping its core layout intact while swapping in geometry, vertex data, indices, and skinning weights from your custom FBX.
 
-The converter uses an existing GTO model as a template, preserving its original structure while replacing selected mesh data with information from an FBX file.
-
-## Features
-
-- Converts FBX mesh data into the game's GTO format.
-- Uses an original GTO file as a structural template.
-- Transfers mesh geometry, vertex data, indices, and skinning information.
-- Preserves the original model structure as much as possible.
-- Includes a simple Windows batch launcher.
-- Designed to work alongside the Noesis GTO plugin.
+## Key Capabilities
+- Exports FBX mesh data into game-ready GTO files for *SWTFU2*.
+- Preserves original hierarchy using a template GTO model.
+- Copies geometry, UVs, indices, and bone weights.
+- Includes a Windows batch launcher (`Start_SWTFU2_GTO_Converter.bat`).
+- Pairs with the Noesis GTO plugin for quick inspection.
 
 ## Requirements
+- Windows OS with Python 3 installed.
+- Source FBX rigged to a matching *SWTFU2* GTO skeleton.
+- Original *SWTFU2* GTO file to act as the structural base.
+- Noesis paired with `swtfu_gto.dll` to preview results.
 
-- Windows
-- Python 3
-- An FBX model compatible with the original GTO skeleton and structure.
-- The original GTO model that will be used as the template.
-- Noesis with the `swtfu_gto.dll` plugin (for inspecting the resulting GTO file).
+## Usage
+1. Unpack the downloaded archive.
+2. Double-click `Start_SWTFU2_GTO_Converter.bat`.
+3. Browse for your input FBX model.
+4. Choose the base GTO template file.
+5. Complete the prompts shown in the terminal.
+6. Verify the output GTO in Noesis or load it in-game.
 
-## How to Use
+> **Note:** Only one submesh is handled per run. Models with multiple parts need separate passes.
 
-1. Extract the downloaded ZIP archive.
-2. Run `Iniciar_SWTFU_GTO_Converter.bat`.
-3. Select the source FBX file.
-4. Select the original GTO file to use as a template.
-5. Follow the instructions provided by the converter.
-6. Open the generated GTO file in Noesis or test it in-game.
+## Limitations
+Because this is an early prototype, arbitrary FBX files are not guaranteed to work. Your input model must match the target *SWTFU2* GTO's bone hierarchy and mesh setup.
 
-**Important:** The converter currently processes one submesh per conversion. Multiple submeshes may require separate conversion operations.
-
-## Compatibility and Limitations
-
-This is an experimental tool, not a universal FBX-to-GTO converter.
-
-The conversion process relies on the source FBX being structurally compatible with the original GTO model, particularly regarding its skeleton, bone hierarchy, and mesh organization.
-
-Results may vary depending on the model. Compatibility with arbitrary FBX files has not been established.
-
-## Testing
-
-The tool was developed and tested using a *Dark Apprentice* character model.
-
-The resulting GTO file was successfully opened in Noesis using the `swtfu_gto.dll` plugin and subsequently tested in *Star Wars: The Force Unleashed*.
-
-These tests demonstrate that the conversion workflow works with the tested model, but do not guarantee compatibility with other models.
+## Verification & Testing
+Built and validated using a *Dark Apprentice* character asset, which loaded cleanly in Noesis (`swtfu_gto.dll`) and rendered properly inside *Star Wars: The Force Unleashed II*. Other character rigs remain untested.
 
 ## AI Disclosure
-
-**This project was generated with the assistance of artificial intelligence (ChatGPT by OpenAI and Claude by Anthropic).**
-
-The code, conversion logic, and supporting files were AI-generated during an experimental reverse-engineering project. The project was tested and refined through practical testing, but it should not be considered a professionally developed or fully validated tool.
+This tool, its conversion logic, and documentation were created with assistance from OpenAI ChatGPT and Anthropic Claude during an experimental reverse-engineering effort. While verified through hands-on tests, treat it as an unofficial prototype.
 
 ## Disclaimer
+Community-made project with no affiliation to Lucasfilm, Disney, Aspyr, or the original studio. Always back up original game archives before modifying files.
 
-This project is an unofficial community tool.
-
-It is not affiliated with, endorsed by, or supported by Lucasfilm, Disney, Aspyr, or the original developers of *Star Wars: The Force Unleashed*.
-
-Use at your own risk. Always keep backups of your original game files and models.
-
-## Project Status
-
-**Version:** 0.1  
-**Status:** Experimental / Proof of Concept
-
-Contributions, testing, bug reports, and feedback are welcome.
+## Status
+- **Release:** v0.1 (Alpha / Proof of Concept)
+- Bug reports, test results, and pull requests are welcome.
